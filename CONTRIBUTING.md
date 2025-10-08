@@ -249,4 +249,3 @@ Follow [Semantic Versioning](https://semver.org/):
 - File an [Issue](https://github.com/tritonminingco/triton-3d-models/issues)
 
 Thank you for contributing! 🙌
-
