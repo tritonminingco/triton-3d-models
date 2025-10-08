@@ -1,0 +1,13 @@
+# These owners will be the default owners for everything in the repo
+*  @tritonminingco/core @tritonminingco/3d
+
+# Model files require review from 3D team
+/models/  @tritonminingco/3d
+
+# CI/CD and scripts require core team review
+/.github/  @tritonminingco/core
+/scripts/  @tritonminingco/core
+
+# Viewer app
+/apps/viewer-next/  @tritonminingco/core
+

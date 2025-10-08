@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist
+build
+coverage
+*.min.js
+*.min.css
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+*.blend
+*.glb
+*.usdz
+

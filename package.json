@@ -1,0 +1,50 @@
+{
+  "name": "@triton/triton-3d-models",
+  "version": "1.0.0",
+  "description": "High-quality 3D model library for Triton Mining Co. AUVs, buoys, ROVs, and components",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "lint:md": "markdownlint '**/*.md' -i node_modules -i apps",
+    "validate:gltf": "node scripts/validate-gltf.mjs",
+    "convert:usdz": "node scripts/convert-usdz.mjs",
+    "thumbs": "python3 scripts/generate-thumbnails.py",
+    "export:glb": "python3 scripts/export-glb.py",
+    "site:dev": "pnpm --dir apps/viewer-next dev",
+    "site:build": "pnpm --dir apps/viewer-next build",
+    "site:preview": "pnpm --dir apps/viewer-next preview"
+  },
+  "keywords": [
+    "3d-models",
+    "gltf",
+    "auv",
+    "rov",
+    "buoy",
+    "marine-robotics",
+    "triton"
+  ],
+  "author": "Triton Mining Co.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tritonminingco/triton-3d-models.git"
+  },
+  "devDependencies": {
+    "@google/model-viewer": "^4.0.0",
+    "gltf-validator": "^2.0.0-dev.3.9",
+    "jsonschema": "^1.4.1",
+    "markdownlint-cli": "^0.42.0",
+    "prettier": "^3.3.3",
+    "three": "^0.169.0",
+    "typescript": "^5.5.0",
+    "zx": "^8.1.9"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
+
